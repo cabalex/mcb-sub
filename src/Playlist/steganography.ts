@@ -1,18 +1,9 @@
 import { ZstdInit } from '@oneidentity/zstd-js';
+import UPNG from '@upng/upng-js';
 
 export async function decode(img: Blob) {
-	const canvas = document.createElement('canvas');
-	const ctx = canvas.getContext('2d');
-	const image = new Image();
-	image.src = URL.createObjectURL(img);
-	await image.decode();
-	if (!ctx) {
-		throw new Error('Could not create canvas context');
-	}
-	canvas.width = image.width;
-	canvas.height = image.height;
-	ctx.drawImage(image, 0, 0);
-	const data = ctx.getImageData(0, 0, ctx.canvas.width, ctx.canvas.height).data;
+	const png = UPNG.decode(await img.arrayBuffer());
+	const data = new Uint8Array(UPNG.toRGBA8(png)[0]);
 	const buffer2 = new Uint8Array(unweave(data.buffer));
 	// find where buffer ends
 	let end = buffer2.length;
