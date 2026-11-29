@@ -278,6 +278,11 @@
 		customLines = [...customLines];
 	}
 
+	function deleteLine(i: number) {
+		customLines.splice(i, 1);
+		customLines = [...customLines];
+	}
+
 	// Only refresh if ends is updated, i.e. the user has inputted an end
 	$: if (step === 'end' && lenEnds >= 0) {
 		seekToLatestEnd();
@@ -427,7 +432,11 @@
 									</button>
 								{/if}
 							{/if}
-							<button class="addAbove" on:click={() => addLineBelow(i)}>+ Add line</button>
+							{#if line.text.length == 0}
+								<button class="addAbove" on:click={() => deleteLine(i)}>- Delete line</button>
+							{:else}
+								<button class="addAbove" on:click={() => addLineBelow(i)}>+ Add line</button>
+							{/if}
 						</div>
 					{/each}
 				</span>
@@ -487,7 +496,11 @@
 									➡️
 								</button>
 							{/if}
-							<button class="addAbove" on:click={() => addLineBelow(i)}>+ Add line</button>
+							{#if line.text.length == 0}
+								<button class="addAbove" on:click={() => deleteLine(i)}>- Delete line</button>
+							{:else}
+								<button class="addAbove" on:click={() => addLineBelow(i)}>+ Add line</button>
+							{/if}
 						</div>
 					{/each}
 				</span>
