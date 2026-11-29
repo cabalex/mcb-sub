@@ -364,7 +364,8 @@ const subtitles: Season[] = [
 					{ name: "The Wrath of the Great Earth", id: 'exH3Kj4MOtc' },
 					{ name: "Power and Division", id: 'TI8Z_gLaKTg' },
 					{ name: "Restrictions Lifted", id: '2rnyeXSZWt8', fx: true },
-					{ name: "Unity of Hearts", id: 'uJvNJepWLOY', fx: true }
+					{ name: "Unity of Hearts", id: 'uJvNJepWLOY', fx: true },
+					{ name: "The Flame of Solidarity", id: '8RCbDfLxCRw' }
 				]
 			},
 			{
