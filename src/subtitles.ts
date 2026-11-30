@@ -414,7 +414,8 @@ const subtitles: Season[] = [
 					{ name: 'A Ira da Terra', id: 'exH3Kj4MOtc' },
 					{ name: 'Poder e Ruptura', id: 'TI8Z_gLaKTg' },
 					{ name: 'Restrições Removidas', id: '2rnyeXSZWt8', fx: true },
-					{ name: 'Corações Unidos', id: 'uJvNJepWLOY', fx: true }
+					{ name: 'Corações Unidos', id: 'uJvNJepWLOY', fx: true },
+					{ name: 'A Chama da Solidariedade', id: '8RCbDfLxCRw' }
 				]
 			}
 		]
