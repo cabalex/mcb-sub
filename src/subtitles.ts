@@ -365,7 +365,8 @@ const subtitles: Season[] = [
 					{ name: "Power and Division", id: 'TI8Z_gLaKTg' },
 					{ name: "Restrictions Lifted", id: '2rnyeXSZWt8', fx: true },
 					{ name: "Unity of Hearts", id: 'uJvNJepWLOY', fx: true },
-					{ name: "The Flame of Solidarity", id: '8RCbDfLxCRw' }
+					{ name: "The Flame of Solidarity", id: '8RCbDfLxCRw' },
+					{ name: "Heavy Dragon in the Deep Blue Sea, Swim so Wild Swim so Free~", id: '7vRcuyeV4yk' }
 				]
 			},
 			{
@@ -490,7 +491,12 @@ export const translationNotes: { [key: string]: { [key: string]: string } } = {
 		<p>Tachy infamously uses a Gyeongsang dialect, specifically from the city of Daegu. It is known for being fast, efficient, and to the point, and when given as a character trait, it gives off the personality of being cute, funny, and charismatic. Tigun also mimics this accent for a line at <span class="timestamp">2:58</span>.</p>
 		<p>We struggled with finding an equivalent English dialect for Tachy. An intuitive choice most translations would gravitate towards is a Southern American accent, as both are more rural regions associated with a more blunt/rough way of speaking. But Daegu isn't <i>that</i> rural, and Southern accents are usually significantly slower; we ultimately ended up aiming for a more Brooklyn/New York-style accent that preserves those traits. (We were also somewhat inspired by <a href="https://x.com/eeso_world/status/2077665059824873732" target="_blank" rel="noopener noreferrer">storyboard artist Seoyeon Lee's fan art of Tachy as a street dancer</a>.)</p>
 		<p>We're not entirely satisfied with the final result, but we also didn't want to overdo it and make it too hard to read. Dialects and accents work much better as an audible trait, not as written text.</p>
-		<p>Tachy also gives Blue Cop a specific hairdo at <span class="timestamp">3:11</span>. In Korea, this is a typical Korean mom hairstyle called the "Ajumma Curly Perm", often seen on <a href="https://entreaout.tistory.com/entry/K%ED%8E%8C%EC%9D%98-%EC%9B%90%EC%A1%B0-%EC%95%84%EC%A4%8C%EB%A7%88-%ED%8C%8C%EB%A7%88" target="_blank" rel="noopener noreferrer">many older mother characters in Korean cartoons or TV shows</a>.`
+		<p>Tachy also gives Blue Cop a specific hairdo at <span class="timestamp">3:11</span>. In Korea, this is a typical Korean mom hairstyle called the "Ajumma Curly Perm", often seen on <a href="https://entreaout.tistory.com/entry/K%ED%8E%8C%EC%9D%98-%EC%9B%90%EC%A1%B0-%EC%95%84%EC%A4%8C%EB%A7%88-%ED%8C%8C%EB%A7%88" target="_blank" rel="noopener noreferrer">many older mother characters in Korean cartoons or TV shows</a>.`,
+		"7vRcuyeV4yk": `
+		<p>This episode's original title is "드래건 잡으러 바다로 갈까요~?", or, literally translated, "Shall we go to the sea to catch a dragon~?". This is a reference to the Korean children's song <a href="https://encykorea.aks.ac.kr/Article/E0003360" target="_blank" rel="noopener noreferrer">"고기를 잡으러 바다로 갈까요"</a>.</p>
+		<p>We ended up localizing it to "Heavy Dragon in the Deep Blue Sea, Swim so Wild Swim so Free~" based off of a similar English children's song, <a href="https://en.wikipedia.org/wiki/Baby_Beluga" target="_blank" rel="noopener noreferrer">Baby Beluga</a>, but @staro_sphere also suggested "Somewhere Beyond the Sea, There's a Dragon Waiting for Me~" based on "Beyond the Sea", most prominently <a href="https://www.youtube.com/watch?v=EchU-2S4SwA" target="_blank" rel="noopener noreferrer">performed by Robbie Williams for the closing credits of Pixar's <i>Finding Nemo</i></a>.</p>
+		<p>At <span class="timestamp">3:50</span>, Buffalo Crush mistakes "Porcaca" for "Poo Kakka". It's really more like "Orcaca" in Korean, but "Poo Kakka" is funnier.</p>
+		`
 	}
 };
 
