@@ -416,7 +416,8 @@ const subtitles: Season[] = [
 					{ name: 'Poder e Ruptura', id: 'TI8Z_gLaKTg' },
 					{ name: 'Restrições Removidas', id: '2rnyeXSZWt8', fx: true },
 					{ name: 'Corações Unidos', id: 'uJvNJepWLOY', fx: true },
-					{ name: 'A Chama da Solidariedade', id: '8RCbDfLxCRw' }
+					{ name: 'A Chama da Solidariedade', id: '8RCbDfLxCRw' },
+					{ name: 'Poderoso Dragão em Alto-Mar, Livre e Selvagem a Nadar~', id: '7vRcuyeV4yk' }
 				]
 			}
 		]
