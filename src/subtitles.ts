@@ -366,7 +366,8 @@ const subtitles: Season[] = [
 					{ name: "Restrictions Lifted", id: '2rnyeXSZWt8', fx: true },
 					{ name: "Unity of Hearts", id: 'uJvNJepWLOY', fx: true },
 					{ name: "The Flame of Solidarity", id: '8RCbDfLxCRw' },
-					{ name: "Heavy Dragon in the Deep Blue Sea, Swim So Wild, Swim So Free~", id: '7vRcuyeV4yk' }
+					{ name: "Heavy Dragon in the Deep Blue Sea, Swim So Wild, Swim So Free~", id: '7vRcuyeV4yk' },
+					{ name: "Porcaca's Bizzare Curse", id: "lNQidiY1-Yg" }
 				]
 			},
 			{
