@@ -418,7 +418,8 @@ const subtitles: Season[] = [
 					{ name: 'Restrições Removidas', id: '2rnyeXSZWt8', fx: true },
 					{ name: 'Corações Unidos', id: 'uJvNJepWLOY', fx: true },
 					{ name: 'A Chama da Solidariedade', id: '8RCbDfLxCRw' },
-					{ name: 'Poderoso Dragão em Alto-Mar, Livre e Selvagem a Nadar~', id: '7vRcuyeV4yk' }
+					{ name: 'Poderoso Dragão em Alto-Mar, Livre e Selvagem a Nadar~', id: '7vRcuyeV4yk' },
+					{ name: 'A Estranha Maldição de Porcaca', id: "lNQidiY1-Yg" }
 				]
 			}
 		]
