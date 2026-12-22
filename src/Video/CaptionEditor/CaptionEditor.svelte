@@ -24,6 +24,23 @@
 			step = 'review';
 		}
 	}
+	if ($video?.id && localStorage.getItem('mcb-customLines-draft')) {
+		const draft = JSON.parse(localStorage.getItem('mcb-customLines-draft') || '{}');
+		if (draft.ytid === $video?.id) {
+			customLines = draft.lines;
+			if (customLines.every(x => x.start !== null && x.end !== null)) {
+				step = 'review';
+			} else if (customLines.every(x => x.start !== null)) {
+				step = 'end';
+			} else {
+				step = 'start';
+			}
+		}
+	}
+
+	$: {
+		localStorage.setItem('mcb-customLines-draft', JSON.stringify({ytid: $video?.id, lines: customLines}))
+	}
 
 	async function loadFromSubtitles() {
 		customLines = [];
@@ -45,15 +62,18 @@
 				JSON.stringify(episode.timings);
 			if (same) {
 				video.set(null);
+				localStorage.removeItem('mcb-customLines-draft');
 				return;
 			}
 		}
 
 		if (customLines.length > 0) {
 			if (confirm("Are you sure you want to delete this draft episode? It can't be undone!")) {
+				localStorage.removeItem('mcb-customLines-draft');
 				video.set(null);
 			}
 		} else {
+			localStorage.removeItem('mcb-customLines-draft');
 			video.set(null);
 		}
 	}
