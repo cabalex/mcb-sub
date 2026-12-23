@@ -367,7 +367,8 @@ const subtitles: Season[] = [
 					{ name: "Unity of Hearts", id: 'uJvNJepWLOY', fx: true },
 					{ name: "The Flame of Solidarity", id: '8RCbDfLxCRw' },
 					{ name: "Heavy Dragon in the Deep Blue Sea, Swim So Wild, Swim So Free~", id: '7vRcuyeV4yk' },
-					{ name: "Porcaca's Bizzare Curse", id: "lNQidiY1-Yg" }
+					{ name: "Porcaca's Bizzare Curse", id: "lNQidiY1-Yg" },
+					{ name: "The Contagious Red Shadow", id: "H-ITPwr8CGY" }
 				]
 			},
 			{
@@ -500,6 +501,9 @@ export const translationNotes: { [key: string]: { [key: string]: string } } = {
 		<p>This episode's original title is "드래건 잡으러 바다로 갈까요~?", or, literally translated, "Shall we go to the sea to catch a dragon~?". This is a reference to the Korean children's song <a href="https://encykorea.aks.ac.kr/Article/E0003360" target="_blank" rel="noopener noreferrer">"고기를 잡으러 바다로 갈까요"</a>.</p>
 		<p>We ended up localizing it to "Heavy Dragon in the Deep Blue Sea, Swim So Wild, Swim So Free~" based off of a similar English children's song, <a href="https://en.wikipedia.org/wiki/Baby_Beluga" target="_blank" rel="noopener noreferrer">Baby Beluga</a>, but @staro_sphere also suggested "Somewhere Beyond the Sea, There's a Dragon Waiting for Me~" based on "Beyond the Sea", most prominently <a href="https://www.youtube.com/watch?v=EchU-2S4SwA" target="_blank" rel="noopener noreferrer">performed by Robbie Williams for the closing credits of Pixar's <i>Finding Nemo</i></a>.</p>
 		<p>At <span class="timestamp">3:50</span>, Buffalo Crush mistakes "Porcaca" for "Poo Kakka". It's really more like "Orcaca" in Korean, but "Poo Kakka" is funnier.</p>
+		`,
+		"lNQidiY1-Yg": `
+		<p>This episode's title is "<b>기묘한</b> 포르카카의 저주", which is machine translated into "The Strange Curse of Porcaca". However, we chose "Porcaca's Bizzare Curse" as it (and Blood Wing as a character) is likely a reference to JoJo's Bizarre Adventure, written in Korean as "죠죠의 <b>기묘한</b> 모험". JJBA Part 1 notably revolves around a similar antagonist with vampiric and mind controlling abilities. "Curse" ("저주", <i>jeouju</i>) also sounds similar to "JoJo" ("죠죠의", <i>jyojyoui</i>).</p>
 		`
 	}
 };
