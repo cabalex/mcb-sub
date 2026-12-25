@@ -420,7 +420,8 @@ const subtitles: Season[] = [
 					{ name: 'Corações Unidos', id: 'uJvNJepWLOY', fx: true },
 					{ name: 'A Chama da Solidariedade', id: '8RCbDfLxCRw' },
 					{ name: 'Poderoso Dragão em Alto-Mar, Livre e Selvagem a Nadar~', id: '7vRcuyeV4yk' },
-					{ name: 'A Estranha Maldição de Porcaca', id: "lNQidiY1-Yg" }
+					{ name: 'A Estranha Maldição de Porcaca', id: "lNQidiY1-Yg" },
+					{ name: "A Sombra Vermelha Contagiosa", id: "H-ITPwr8CGY" }
 				]
 			}
 		]
