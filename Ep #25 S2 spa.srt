@@ -1,0 +1,830 @@
+1
+00:00:01,651 --> 00:00:03,580
+¿Esa es la Speranza?
+
+2
+00:00:03,580 --> 00:00:04,948
+[La batalla del arca roja] 
+Es aterradoramente enorme.
+
+3
+00:00:04,948 --> 00:00:06,442
+¡I-Increíble!
+
+4
+00:00:07,243 --> 00:00:08,509
+¿Podría ser esa una entrada?
+
+5
+00:00:08,509 --> 00:00:12,179
+Sí. Pero es imposible que Flame Nova haya dejado la puerta abierta.
+
+6
+00:00:12,179 --> 00:00:15,330
+Quizás podamos forzarla para abrirla anulando manualmente el panel de control.
+
+7
+00:00:15,330 --> 00:00:17,528
+¡Muy bien! Esa es nuestra señal para actuar.
+
+8
+00:00:17,528 --> 00:00:21,814
+También estuve investigando la tecnología de las cápsulas de escape para Metal Cardbots. Estoy seguro de que puede ayudar.
+
+9
+00:00:21,814 --> 00:00:24,605
+Tengan la seguridad de que tengo todos los datos relevantes.
+
+10
+00:00:24,605 --> 00:00:25,649
+Muy bien.
+
+11
+00:00:25,649 --> 00:00:28,295
+¡A todas las unidades! ¡Hay que recuperar la Speranza, cueste lo que cueste!
+
+12
+00:00:28,295 --> 00:00:29,210
+¡Entendido!
+
+13
+00:00:31,452 --> 00:00:33,484
+No estoy soñando, ¿verdad?
+
+14
+00:00:34,417 --> 00:00:36,118
+¡¡M-M-M-M-M-Miren!!
+
+15
+00:00:36,451 --> 00:00:37,700
+¡Tenemos que aterrizar rápido!
+
+16
+00:00:37,700 --> 00:00:40,960
+¡Afirmativo! Llegando a Speranza. ¡Estación Speranza!
+
+17
+00:00:53,249 --> 00:00:55,935
+¿Dónde dijiste que estaban tus viejos amigos y tu Metal Breath?
+
+18
+00:00:55,935 --> 00:00:58,899
+Red Blitz me dijo que buscara la puerta roja, pero...
+
+19
+00:00:58,899 --> 00:01:01,301
+Pan comido. Lo encontraremos por el camino.
+
+20
+00:01:01,301 --> 00:01:02,734
+Sí. Démonos prisa.
+
+21
+00:01:07,468 --> 00:01:10,885
+Este escenario es demasiado pequeño para ti. Un bot que clama por la libertad...
+
+22
+00:01:10,885 --> 00:01:13,164
+Un ave atrapada en una jaula, si se me permite decirlo.
+
+23
+00:01:13,164 --> 00:01:14,430
+¡¡Sky Gallop!!
+
+24
+00:01:14,430 --> 00:01:17,329
+¡Este lugar es demasiado desfavorable para un bot cuya especialidad es volar!
+
+25
+00:01:17,329 --> 00:01:20,347
+No se preocupen, no voy a caer con una herida tan grave.
+
+26
+00:01:20,347 --> 00:01:22,263
+¡Ahora, que continúe el duelo!
+
+27
+00:01:22,861 --> 00:01:24,390
+Con mucho gusto.
+
+28
+00:01:26,899 --> 00:01:29,825
+Como era de esperarse. ¡El sistema de defensa de la plataforma estaba en pleno funcionamiento!
+
+29
+00:01:29,825 --> 00:01:32,493
+¡Je! Puedo esquivar fácilmente todas estas balas-
+
+30
+00:01:32,493 --> 00:01:35,349
+¡Chico! ¡No subestimes la potencia de fuego de nuestro sistema de defensa!
+- ¡Ay! ¡¡Papaaaá!!
+
+31
+00:01:35,349 --> 00:01:37,706
+Pero tenemos que entrar ahí de alguna manera...
+
+32
+00:01:37,706 --> 00:01:40,150
+¡Ah! ¡Todos, síganme!
+
+33
+00:01:40,694 --> 00:01:41,734
+¿Qué vas a hacer?
+
+34
+00:01:46,682 --> 00:01:47,900
+¡Ahora es nuestra oportunidad!
+
+35
+00:01:47,900 --> 00:01:48,674
+¡A la carga!
+
+36
+00:01:58,986 --> 00:02:01,635
+¡Oye! ¡Tienes mucho valor!
+
+37
+00:02:01,635 --> 00:02:02,802
+¡No es nada!
+
+38
+00:02:18,860 --> 00:02:19,634
+¡¡¡Sky Gallop!!!
+
+39
+00:02:19,634 --> 00:02:22,943
+Ahora, entrégame el Metal Breath, o si no...
+
+40
+00:02:22,943 --> 00:02:23,859
+¡¡Alto!!
+
+41
+00:02:23,859 --> 00:02:27,694
+Mientras tú estés a salvo, mi señorita, no importa lo que me pase a mí.
+
+42
+00:02:27,694 --> 00:02:29,550
+¡¿De qué estás hablando?!
+
+43
+00:02:29,550 --> 00:02:35,234
+He estado vagando en soledad por esta extraña tierra nueva, pero tú me has devuelto la alegría de volar.
+
+44
+00:02:35,234 --> 00:02:38,139
+¡Así que no te preocupes por mí y huye!
+
+45
+00:02:38,139 --> 00:02:38,936
+¡No!
+
+46
+00:02:44,646 --> 00:02:47,120
+¡Metal Cardbot! ¡Change Up!
+
+47
+00:02:51,622 --> 00:02:52,876
+¡Sky Gallop..!
+
+48
+00:02:54,283 --> 00:02:55,400
+¡Sellada!
+
+49
+00:02:55,400 --> 00:02:56,280
+¡Glober!
+
+50
+00:02:57,783 --> 00:02:58,867
+¡Acelera!
+
+51
+00:03:01,352 --> 00:03:03,682
+Sky Gallop. Pero que torpe...
+
+52
+00:03:03,682 --> 00:03:05,252
+¡Je! ¡Vamos tras ellos!
+
+53
+00:03:05,252 --> 00:03:10,899
+Yo me encargo de esa niña. Ustedes ocúpense de los invitados de arriba.
+
+54
+00:03:10,899 --> 00:03:13,492
+¿Blue Cop? ¡Genial! ¡Es hora de vengarnos!
+
+55
+00:03:13,492 --> 00:03:16,500
+Espera. No tiene sentido. ¡¿Quieres que los dos luchemos contra todos ellos?!
+
+56
+00:03:16,699 --> 00:03:17,893
+Je. ¿Tienes miedo, hermano?
+
+57
+00:03:17,893 --> 00:03:19,347
+¡Ese no es el punto!
+
+58
+00:03:19,347 --> 00:03:22,878
+No se preocupen. Les daré poder.
+
+59
+00:03:22,878 --> 00:03:23,646
+¿Es...?
+
+60
+00:03:25,728 --> 00:03:26,800
+¡Siguiente!
+
+61
+00:03:28,139 --> 00:03:29,889
+¡Oye! ¡Ese era mío!
+
+62
+00:03:29,889 --> 00:03:30,978
+Lo siento.
+
+63
+00:03:30,978 --> 00:03:33,465
+Buen trabajo. Entremos. ¿Eh?
+
+64
+00:03:34,899 --> 00:03:36,329
+¿Qué es esto? ¿Nos están dando la bienvenida?
+
+65
+00:03:36,329 --> 00:03:37,925
+¡No! ¡Esperen!
+
+66
+00:03:39,000 --> 00:03:41,175
+¿Los hermanos Flash Vector y Spark Bit?
+
+67
+00:03:41,175 --> 00:03:43,926
+¡Genial! ¡Es hora de vengarnos!
+
+68
+00:03:43,926 --> 00:03:45,997
+¿No te parecen un poco raros?
+
+69
+00:03:45,997 --> 00:03:47,699
+Sí. Hay algo extraño en ellos.
+
+70
+00:03:48,401 --> 00:03:51,379
+Pero... ¡¡Lo único que tenemos que hacer es acabar con ellos!!
+
+71
+00:03:51,379 --> 00:03:51,992
+¡¡¡Muy bien!!!
+
+72
+00:04:00,669 --> 00:04:03,598
+¡¿El puño de ese cabeza de piña siempre fue así de fuerte?!
+
+73
+00:04:03,598 --> 00:04:06,569
+¿Me dejó fuera de combate un enano como él?
+
+74
+00:04:06,569 --> 00:04:10,572
+La Cosmic Stone, una piedra sagrada que Deus Machina escondió en su santuario.
+
+75
+00:04:10,572 --> 00:04:15,287
+¡Con ella, nosotros, los Metal Cardbots, podemos desatar un poder más allá de todos los límites!
+
+76
+00:04:15,287 --> 00:04:16,850
+Poder más allá...
+
+77
+00:04:16,850 --> 00:04:17,968
+¿De todos los límites?
+
+78
+00:04:23,649 --> 00:04:25,254
+¡Manténganse atrás!
+
+79
+00:04:25,254 --> 00:04:27,689
+¡Están en desventaja sin sus tarjetas de arma!
+
+80
+00:04:27,689 --> 00:04:28,884
+¡Me uniré a ustedes!
+
+81
+00:04:34,971 --> 00:04:36,471
+¿A dónde creen que van?
+
+82
+00:04:36,471 --> 00:04:37,786
+¿Qué es eso?
+
+83
+00:04:37,786 --> 00:04:39,283
+¡Es una de las extremidades de Flame Nova!
+
+84
+00:04:39,283 --> 00:04:40,170
+¡¿Qué?!
+
+85
+00:04:41,692 --> 00:04:43,968
+Pórtate bien y entrega el Metal Breath.
+
+86
+00:04:43,968 --> 00:04:45,182
+¡Ay no!
+
+87
+00:04:45,182 --> 00:04:47,259
+No tiene sentido huir.
+
+88
+00:04:49,341 --> 00:04:50,629
+¡¡Capture Whip!!
+
+89
+00:04:52,137 --> 00:04:54,728
+Se los dije... ¡es inútil!
+
+90
+00:04:57,824 --> 00:04:58,915
+¡¡Papá!!
+
+91
+00:04:58,915 --> 00:05:01,603
+¡¿Qué diablos comieron para ser tan fuertes?!
+
+92
+00:05:02,720 --> 00:05:03,610
+Se nos acaba el tiempo...
+
+93
+00:05:03,610 --> 00:05:04,576
+¡Iremos!
+
+94
+00:05:05,641 --> 00:05:06,317
+¿Están seguros?
+
+95
+00:05:06,317 --> 00:05:09,483
+¡Somos pequeños, así que les cuesta más notarnos!
+
+96
+00:05:10,983 --> 00:05:12,807
+Ese es un gran espíritu periodístico.
+
+97
+00:05:12,807 --> 00:05:13,620
+¡Chicos!
+
+98
+00:05:13,620 --> 00:05:14,559
+¡Muy bien!
+
+99
+00:05:14,559 --> 00:05:16,225
+¡Mantengámoslos ocupados!
+
+100
+00:05:16,225 --> 00:05:18,259
+¿Sigo corriendo por ahí?
+
+101
+00:05:18,259 --> 00:05:19,649
+¡Yo los cubro!
+
+102
+00:05:30,345 --> 00:05:31,146
+¡¡Glober!!
+
+103
+00:05:31,956 --> 00:05:35,172
+Por alguna razón los grandotes siempre son malos conmigo...
+
+104
+00:05:35,172 --> 00:05:36,634
+Estaré bien.
+
+105
+00:05:36,634 --> 00:05:41,500
+Protege el Metal Breath a toda costa, por el bien de mi gente que duerme en esta nave.
+
+106
+00:05:41,500 --> 00:05:43,499
+Lo haré, así que descansa un poco por ahora.
+
+107
+00:05:44,408 --> 00:05:48,115
+Bueno, pues. Es el fin, señorita Peruru.
+
+108
+00:06:05,456 --> 00:06:08,000
+Aquí está. El panel del que nos habló Musclehyde.
+
+109
+00:06:08,451 --> 00:06:09,497
+¡Sebastián! ¡Los datos!
+
+110
+00:06:09,497 --> 00:06:10,230
+¡Tenga!
+
+111
+00:06:12,944 --> 00:06:14,975
+Tío, ¿estás seguro de que funcionará?
+
+112
+00:06:14,975 --> 00:06:19,927
+Aunque sea una nave espacial alienígena, los circuitos básicos probablemente sean similares a los nuestros. Solo tendremos que improvisar.
+
+113
+00:06:19,927 --> 00:06:22,408
+(Jun, Peruru. Por favor, cuídense.) (FX-italic)
+
+114
+00:06:31,678 --> 00:06:33,612
+(¡Todos...! ¡Jun...!) (FX-italic)
+
+115
+00:06:36,191 --> 00:06:37,658
+¡Deep Bite! ¡Ahí!
+
+116
+00:06:39,170 --> 00:06:40,079
+Debe ser aquí.
+
+117
+00:06:48,879 --> 00:06:50,937
+¡REX! ¡¡INFERNO!!
+
+118
+00:07:01,730 --> 00:07:02,923
+¡Niños! ¡Atrás!
+
+119
+00:07:02,923 --> 00:07:04,466
+¡¡¡PAPÁ!!! (FX-bold)
+
+120
+00:07:13,687 --> 00:07:17,800
+Te atrapé. Parece que esos hermanos están causando un buen alboroto.
+
+121
+00:07:22,699 --> 00:07:24,709
+Ay... ¿Qué fue eso?
+
+122
+00:07:24,709 --> 00:07:25,420
+¡Uf, qué susto! (FX-megaTrucker)
+
+123
+00:07:25,420 --> 00:07:26,870
+¿Verdad?
+
+124
+00:07:26,870 --> 00:07:27,372
+¿Qué?
+
+125
+00:07:27,372 --> 00:07:28,778
+Dije que a mí también me dio un susto.
+
+126
+00:07:28,778 --> 00:07:31,336
+Guau. ¡Eso fue un estruendo enorme! (FX-shadowX)
+
+127
+00:07:31,336 --> 00:07:32,834
+Supongo que ya no podremos dormir gracias a ese alboroto. (FX-megaAmbler)
+
+128
+00:07:32,834 --> 00:07:34,290
+¿No está un poco oscuro aquí? (FX-phoenixFire)
+
+129
+00:07:34,290 --> 00:07:35,682
+Creo que este es nuestro castigo por causar problemas. (FX-fletaZ)
+
+130
+00:07:35,682 --> 00:07:37,629
+Se supone que debería estar alimentando a los gatos. (FX-dexter)
+
+131
+00:07:37,629 --> 00:07:38,444
+¡Yo también necesito comida! (FX-buffaloCrush)
+
+132
+00:07:38,444 --> 00:07:39,898
+Son los grandotes los que estaban causando problemas, no nosotros. (FX-busterGallon)
+
+133
+00:07:39,898 --> 00:07:42,259
+Es porque ese idiota puso su enorme trasero en mi- (FX-blackHook)
+
+134
+00:07:42,259 --> 00:07:43,319
+Deja de ser tan quisquilloso. (FX-heavyIron)
+
+135
+00:07:43,319 --> 00:07:44,149
+¡¿Quieres pelear?! (FX-blackHook)
+
+136
+00:07:44,149 --> 00:07:45,663
+Silencio. Viene alguien. (FX-heavyIron)
+
+137
+00:07:47,300 --> 00:07:48,250
+¡¡JUN!! (FX-ua)
+
+138
+00:07:49,689 --> 00:07:51,625
+¡El Metal Breath ahora es mío!
+
+139
+00:07:51,625 --> 00:07:53,124
+Nunca...
+
+140
+00:07:53,124 --> 00:07:53,829
+¿Qué dijiste?
+
+141
+00:07:53,829 --> 00:07:57,913
+Nunca te lo dejaré. ¡Por el bien de mis amigos!
+
+142
+00:07:57,913 --> 00:08:00,749
+¿Amigos? ¿Te refieres a...?
+
+143
+00:08:02,240 --> 00:08:03,706
+...¿ellos, tal vez?
+
+144
+00:08:04,105 --> 00:08:04,985
+¡¡Peruru!!
+
+145
+00:08:04,985 --> 00:08:06,733
+¡¡Flame... Nova!!
+
+146
+00:08:06,733 --> 00:08:07,697
+Míralos.
+
+147
+00:08:07,697 --> 00:08:13,161
+¿De verdad crees que dos especies, tan diferentes en tamaño y apariencia, podrían ser amigos?
+
+148
+00:08:13,161 --> 00:08:16,752
+Llegamos a este planeta sin un lugar donde vivir. Es inevitable que uno de nosotros esté condenado a la extinción.
+
+149
+00:08:16,752 --> 00:08:20,742
+¡Los humanos... o los Metal Cardbots!
+
+150
+00:08:20,742 --> 00:08:22,838
+Ahora, intentémoslo de nuevo.
+
+151
+00:08:25,819 --> 00:08:28,848
+No me digas que... ¡¿Rompiste el sello de las Metal Cards?!
+
+152
+00:08:28,848 --> 00:08:34,403
+Sí. ¡Los dos mil millones de camaradas que han estado durmiendo en esta nave finalmente despertarán!
+
+153
+00:08:36,403 --> 00:08:37,129
+¡¿Pero qué...?!
+
+154
+00:08:41,798 --> 00:08:42,779
+¡Cariño!
+
+155
+00:08:42,779 --> 00:08:44,088
+¿Una tarjeta?
+
+156
+00:08:46,370 --> 00:08:49,884
+¡Peruru! ¡Quítate el Metal Breath! ¡O tu brazo quedará...!
+
+157
+00:08:49,884 --> 00:08:51,753
+¡Sí! ¡Quítatelo ya!
+
+158
+00:08:51,753 --> 00:08:55,224
+Es absurdo que una humana insignificante como tú lo tenga...
+
+159
+00:08:55,224 --> 00:08:57,383
+¿Convivir? ¡No me hagas reír!
+
+160
+00:08:57,383 --> 00:09:01,144
+¡Para ustedes, los humanos, no somos más que monstruos a los que hay que exterminar!
+
+161
+00:09:04,744 --> 00:09:07,893
+¡Solo hay una forma de que sobrevivamos!
+
+162
+00:09:07,893 --> 00:09:11,442
+¡Y es convertir este planeta en un segundo Machina!
+
+163
+00:09:15,499 --> 00:09:16,864
+¡Quítatelo ya, Peruru!
+
+164
+00:09:17,364 --> 00:09:20,491
+¡No...! ¡Nunca me lo quitaré!
+
+165
+00:09:20,491 --> 00:09:24,356
+Salvaré... la voluntad de Mukara...
+
+166
+00:09:24,356 --> 00:09:28,721
+¡Y la amistad entre... los humanos y los Metal Cardbots...!
+
+167
+00:09:29,221 --> 00:09:31,802
+¡Los mantendré a salvo, pase lo que pase!
+
+168
+00:09:31,802 --> 00:09:35,644
+Muy bien. Veamos cuánto puedes aguantar.
+
+169
+00:09:35,644 --> 00:09:38,750
+(¡Ayúdenme... Mukara... Jun...!) (FX-italic)
+
+170
+00:09:39,725 --> 00:09:40,815
+¡Mega Trucker!
+
+171
+00:09:42,509 --> 00:09:43,317
+¡Set Up!
+
+172
+00:09:46,568 --> 00:09:49,307
+¡Mega Power Tackle! (FX-megaTrucker)
+
+173
+00:09:49,798 --> 00:09:50,654
+¡Mega Ambler!
+
+174
+00:09:51,812 --> 00:09:53,720
+¡Forceps Shock! (FX-megaAmbler)
+
+175
+00:09:56,649 --> 00:09:57,984
+¡Jejeje! (FX-shadowX)
+
+176
+00:09:58,484 --> 00:09:59,702
+¡¿Quiénes son estos bots?!
+
+177
+00:10:00,202 --> 00:10:01,691
+¡Spinning Cutter!
+
+178
+00:10:03,070 --> 00:10:04,126
+¡Phoenix Fire!
+
+179
+00:10:06,320 --> 00:10:07,399
+¡¡Burning...!!
+
+180
+00:10:07,399 --> 00:10:08,649
+¡¡Hammer!! (FX-phoenixFire)
+
+181
+00:10:16,624 --> 00:10:18,212
+¿Estás bien, Peruru?
+
+182
+00:10:18,212 --> 00:10:19,519
+¡Jun!
+
+183
+00:10:23,802 --> 00:10:24,707
+¡Detrás de ti!
+
+184
+00:10:25,240 --> 00:10:25,952
+¡¡Rock Crush!!
+
+185
+00:10:28,822 --> 00:10:29,865
+¡Dexter!
+
+186
+00:10:32,730 --> 00:10:33,778
+Eso estuvo cerca. (FX-fletaZ)
+
+187
+00:10:33,778 --> 00:10:35,471
+Gr-gracias...
+
+188
+00:10:43,730 --> 00:10:46,173
+¡Wild... Slash! (FX-wildGuardy)
+
+189
+00:10:47,677 --> 00:10:50,179
+Nunca te perdonaré... (FX-wildGuardy)
+
+190
+00:10:50,179 --> 00:10:51,360
+¡por amenazar a mi amigo! (FX-wildGuardy)
+
+191
+00:10:51,360 --> 00:10:52,778
+¡¡Wild Guardy!!
+
+192
+00:10:54,408 --> 00:10:56,778
+¿Se despertaron de la Speranza?
+
+193
+00:10:56,778 --> 00:10:58,854
+¡Por desgracia, es ahí donde te equivocas! (FX-blackHook)
+
+194
+00:10:59,153 --> 00:11:01,889
+¡Eres... Black Hook!
+
+195
+00:11:01,889 --> 00:11:03,519
+¡Muchachos! ¡Abran fuego! (FX-blackHook)
+
+196
+00:11:03,519 --> 00:11:05,373
+¡¡Sí, capitán!! (FX-buffaloCrush)
+
+197
+00:11:05,373 --> 00:11:07,850
+¡Hace mucho tiempo que no sentía tanta emoción! (FX-busterGallon)
+
+198
+00:11:08,981 --> 00:11:10,936
+Entonces...
+
+199
+00:11:10,936 --> 00:11:12,889
+¡¿Quiénes son ustedes?!
+
+200
+00:11:13,389 --> 00:11:14,951
+¿Quiénes son, preguntas?
+
+201
+00:11:15,849 --> 00:11:18,201
+Saludos, héroe de los Star Guardians. (FX-heavyIron)
+
+202
+00:11:18,201 --> 00:11:19,469
+¡¿No puede ser-?!
+
+203
+00:11:25,885 --> 00:11:28,764
+Como parece que no sabes mucho sobre ellos, ¡te daré una lección especial!
+
+204
+00:11:28,764 --> 00:11:30,750
+Jun... ¡Chicos...!
+
+205
+00:11:30,750 --> 00:11:31,927
+Todos los bots que están aquí...
+
+206
+00:11:31,927 --> 00:11:33,778
+¡son mis amigos!
+
+207
+00:11:38,128 --> 00:11:41,187
+¡Flame Nova! ¡Es hora de ajustar cuentas contigo!
+
